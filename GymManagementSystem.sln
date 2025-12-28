@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GymManagementPL", "GymManagementPL\GymManagementPL.csproj", "{FBC47C51-7B02-434D-81B6-DA72204D8694}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GymManagementDL", "GymManagementDL\GymManagementDL.csproj", "{2ACEFA81-E1F2-46C6-9E91-B3758C3D9171}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GymManagementBLL", "GymManagementBLL\GymManagementBLL.csproj", "{AD26F1ED-65CD-40BF-AE96-2AE6403A491A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FBC47C51-7B02-434D-81B6-DA72204D8694}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FBC47C51-7B02-434D-81B6-DA72204D8694}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FBC47C51-7B02-434D-81B6-DA72204D8694}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FBC47C51-7B02-434D-81B6-DA72204D8694}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2ACEFA81-E1F2-46C6-9E91-B3758C3D9171}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2ACEFA81-E1F2-46C6-9E91-B3758C3D9171}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2ACEFA81-E1F2-46C6-9E91-B3758C3D9171}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2ACEFA81-E1F2-46C6-9E91-B3758C3D9171}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AD26F1ED-65CD-40BF-AE96-2AE6403A491A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD26F1ED-65CD-40BF-AE96-2AE6403A491A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD26F1ED-65CD-40BF-AE96-2AE6403A491A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD26F1ED-65CD-40BF-AE96-2AE6403A491A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
